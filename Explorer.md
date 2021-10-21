@@ -7,4 +7,4 @@ The settings for ObservatoryExplorer will populate in an expandable node in the 
 
 ## Custom Criteria
 The Explorer plugin for ObservatoryCore brings with it a much more flexible and easier to use Custom Criteria file format powered by Lua. For details on how to use this feature, please refer to this page:
-https://github.com/Xjph/ObservatoryCore/wiki/Explorer-%E2%80%94-Lua-Custom-Criteria
+https://github.com/Xjph/ObservatoryCore/wiki/Lua-Custom-Criteria
