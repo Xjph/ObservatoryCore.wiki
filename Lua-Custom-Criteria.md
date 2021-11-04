@@ -288,7 +288,7 @@ end
 
 ## Formatting Strings
 
-You can use `string.format` for greater control over the display numbers than the simple "largest whole number" approach of `math.floor`.
+You can use `string.format` for greater control over the display of numbers than the simple "largest whole number" approach of `math.floor`.
 
 `string.format` accepts a string as its first argument into which you want to insert your formatted values using a set of placeholder tokens to denote where those values will be placed and how to format them, followed by the value(s) to insert. 
 
