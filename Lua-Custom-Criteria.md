@@ -303,7 +303,7 @@ Which limits the output to a single decimal place, resulting in "Temperature: 42
 
 Placeholder tokens start with `%`, followed by an optional format specification (`.1` in the above example), and are terminated by a character indicating the type of value to expect (in this case `f` for `float`).
 
-The complete set of tokens available is beyond the scope of this documentation, but those most useful for use within custom criteria are:
+The complete set of tokens available is beyond the scope of this documentation, but those most useful within custom criteria are:
 
 * `%f` - float
 * `%i` - integer
