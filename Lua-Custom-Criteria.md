@@ -286,6 +286,47 @@ end
 ::End::
 ```
 
+## Formatting Strings
+
+You can use `string.format` for greater control over the display numbers than the simple "largest whole number" approach of `math.floor`.
+
+`string.format` accepts a string as its first argument into which you want to insert your formatted values using a set of placeholder tokens to denote where those values will be placed and how to format them, followed by the value(s) to insert. 
+
+A simple example: 
+`string.format('Temperature: %f K, Pressure: %fPa', scan.SurfaceTemperature, scan.SurfacePressure)`
+
+This results in a string similar to "Temperature: 42.87649 K, Pressure: 15.32398Pa". Generally you won't need that level of precision in your output, so you can further refine that with something like: 
+
+`string.format('Temperature: %.1f K, Pressure: %.1fPa', scan.SurfaceTemperature, scan.SurfacePressure)` 
+
+Which limits the output to a single decimal place, resulting in "Temperature: 42.9 K, Pressure: 15.3Pa" for the same input. Notice that the output is _rounded_, rather than being truncated.
+
+Placeholder tokens start with `%`, followed by an optional format specification (`.1` in the above example), and are terminated by a character indicating the type of value to expect (in this case `f` for `float`).
+
+The complete set of tokens available is beyond the scope of this documentation, but those most useful for use within custom criteria are:
+
+* `%f` - float
+* `%i` - integer
+* `%e` - exponential float
+* `%s` - string
+* `%%` - inserts a "%" symbol (a single `%` is interpreted as the start of a token)
+
+The options to format the output can specify padding, sign inclusion, and decimal places to express, and can be succinctly summarised as `%{sign inclusion}{padding amount}{.decimal places}f`.
+
+Specifying the number of decimal places works as one might expect, with the number being rounded to the places specified, as in the above example.
+
+Padding amount is the minimum number of characters long the output will be. For example an integer padded with `%5i` will insert as `'   26'` with three leading spaces to make a total of five characters. Padding _will not truncate_, and numbers that exceed the padding amount will still be retained. Prefixing the padding amount with a `0` will pad with zeroes instead of spaces (e.g., `%05i` resulting in `'00026'`), while a negative number can be specified for padding to left-justify the number, if desired (e.g., `%-5i` resulting in `'26   '`).
+
+A `+` can be prefixed to explicity include the positive sign in your output. For example, `string.format('Ascending node: %+f°', scan.AscendingNode)` to output "Ascending node: +27.15675°".
+
+Finally, all of these can be combined to simultaneously specify sign, padding, and decimal precision:
+
+`string.format('Ascending node: %+06.1f°', scan.AscendingNode)`
+
+This results in an explictly signed number to one decimal place zero-padded to 6 characters (including the sign and decimal point):
+
+"Ascending node: +027.2°"
+
 ## Errors
 There are two wide categories that errors in scripts can fall into, syntax errors in which the script itself is not valid Lua code, and data based errors where the script language can be considered correct, but is not able to produce a usable result for a particular set of scan data.
 
