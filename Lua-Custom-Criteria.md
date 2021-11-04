@@ -315,7 +315,7 @@ The options to format the output can specify padding, sign inclusion, and decima
 
 Specifying the number of decimal places works as one might expect, with the number being rounded to the places specified, as in the above example.
 
-Padding amount is the minimum number of characters long the output will be. For example an integer padded with `%5i` will insert as `'   26'` with three leading spaces to make a total of five characters. Padding _will not truncate_, and numbers that exceed the padding amount will still be retained. Prefixing the padding amount with a `0` will pad with zeroes instead of spaces (e.g., `%05i` resulting in `'00026'`), while a negative number can be specified for padding to left-justify the number, if desired (e.g., `%-5i` resulting in `'26   '`).
+Padding amount is the minimum number of characters long the output will be. For example an integer padded with `%5i` will insert as "&nbsp;&nbsp;&nbsp;26" with three leading spaces to make a total of five characters. Padding _will not truncate_, and numbers that exceed the padding amount will still be retained. Prefixing the padding amount with a `0` will pad with zeroes instead of spaces (e.g., `%05i` resulting in "00026"), while a negative number can be specified for padding to left-justify the number, if desired (e.g., `%-5i` resulting in "26&nbsp;&nbsp;&nbsp;").
 
 A `+` can be prefixed to explicity include the positive sign in your output. For example, `string.format('Ascending node: %+f°', scan.AscendingNode)` to output "Ascending node: +27.15675°".
 
