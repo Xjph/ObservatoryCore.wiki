@@ -159,6 +159,8 @@ All criteria have access to five objects which are passed in from Explorer to th
 * `scan.Periapsis` (float): Argument of periapsis in degrees.
 * `scan.OrbitalPeriod` (float): Orbital period in seconds.
 * `scan.RotationPeriod` (float): Rotational period in seconds.
+* `scan.AscendingNode` (float): Longitude of ascending node in degrees.*
+* `scan.MeanAnomaly` (float): Mean anomaly in degrees.*
 * `scan.AxialTilt` (float): Axial tilt in radians.
 * `scan.Rings` (collection): See [Collections and Iterators](#collections-and-iterators).
 * `scan.ReserveLevel` (string): Mineral reserve level description.
@@ -170,6 +172,8 @@ All criteria have access to five objects which are passed in from Explorer to th
 * `scan.Luminosity` (string): Luminosity class of star, e.g., "Va".
 * `scan.WasDiscovered` (bool): Previously discovered body true/false.
 * `scan.WasMapped` (bool): Previously mapped body true/false.
+
+<sup>\* Only available in scans on or after 2021-09-22.</sup>
 
 ### Collections and Iterators
 
@@ -405,6 +409,9 @@ The `parents` object requires a bit more data munging, on account of the origina
 * Sudarsky class V gas giant
 * Helium rich gas giant
 * Helium gas giant
+* Barycentre* 
+
+<sup>\* This class doesn't exist in the original journals, but is injected into barycentre scans by Observatory Explorer to help identify them when writing custom criteria.</sup>
 
 ### StarType Values
 * Main sequence types: O B A F G K M
