@@ -327,6 +327,8 @@ This results in an explictly signed number to one decimal place zero-padded to 6
 
 "Ascending node: +027.2°"
 
+As an added treat this is not custom criteria or Lua specific, and many other languages use this same style of string value insertion (C, Java, Python, PHP, Ruby, and many others!) So congratulations, you've learned something potentially useful! :D
+
 ## Errors
 There are two wide categories that errors in scripts can fall into, syntax errors in which the script itself is not valid Lua code, and data based errors where the script language can be considered correct, but is not able to produce a usable result for a particular set of scan data.
 
