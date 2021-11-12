@@ -36,7 +36,7 @@ scan.Landable and scan.SurfaceTemperature > 1500
 
 A `::Detail::` directive on the line _immediately following_ a simple criteria expression indicates that the next line will be a string valued expression which is to be displayed in the "Detail" column.
 
-The string expression itself is a single-line Lua expression which must result in a single string. In this example we use Lua's _concatenation operator_, `..`, to build more presentable output than just tossing the temperature value there by itself. We also use `math.floor`, a function from [Lua's built-in `math` library](http://lua-users.org/wiki/MathLibraryTutorial), to remove unnecessary decimal places from the original journal values.
+The string expression itself is a single-line Lua expression which must result in a single string. In this example we use Lua's _concatenation operator_, `..`, to build more presentable output than just tossing the temperature value there by itself. We also use `math.floor`, a function from [Lua's built-in `math` library](http://lua-users.org/wiki/MathLibraryTutorial), to remove unnecessary decimal places from the original journal values. If more control over how numbers are displayed is desired then `string.format` can be used instead. You can find [a section detailing its use](#formatting-strings) below.
 
 ### Complex Criteria
 
