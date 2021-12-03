@@ -478,7 +478,7 @@ RoguePlanet
 Nebula
 StellarRemnantNebula
 
-###Ring Classes
+### Ring Classes
 * eRingClass_Rocky
 * eRingClass_Icy
 * eRingClass_MetalRich
