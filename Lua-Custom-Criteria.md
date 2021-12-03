@@ -477,3 +477,11 @@ K_OrangeGiant
 RoguePlanet
 Nebula
 StellarRemnantNebula
+
+###Ring Classes
+* eRingClass_Rocky
+* eRingClass_Icy
+* eRingClass_MetalRich
+* eRingClass_Metalic
+
+<sup>Yes, that last one is misspelled, that's how it is in the journal.</sup>
