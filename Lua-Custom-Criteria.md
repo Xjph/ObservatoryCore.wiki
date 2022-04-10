@@ -270,7 +270,7 @@ if ammoniaWaterPair ~= scan.StarSystem then
   if (scan.PlanetClass == 'Water world'  and systemHasAmmoniaWorld(system))
   or (scan.PlanetClass == 'Ammonia world' and systemHasWaterWorld(system)) then
     ammoniaWaterPair = scan.StarSystem
-    return true, 'Ammonia & Water World in same system', ''
+    return true, 'Ammonia and Water World in same system', ''
   end
 end
 ::End::
@@ -280,7 +280,7 @@ if ammoniaEarthlikePair ~= scan.StarSystem then
   if (scan.PlanetClass == 'Earthlike body' and systemHasAmmoniaWorld(system))
   or (scan.PlanetClass == 'Ammonia world' and systemHasEarthlikeWorld(system)) then
     ammoniaEarthlikePair = scan.StarSystem
-    return true, 'Ammonia & Earth-like in same system', ''
+    return true, 'Ammonia and Earth-like in same system', ''
   end
 end
 ::End::
