@@ -1,4 +1,4 @@
-Version v0.1.249.2107 of Observatory Core's Explorer plugin introduces a completely new [Lua](https://www.lua.org/about.html)-based format for creating custom user criteria. This new format should be easier to use and significantly more powerful than both the previous [Expression Evaluator](https://github.com/codingseb/ExpressionEvaluator) criteria, and the [original Elite Observatory XML criteria format](https://github.com/Xjph/EliteObservatory/wiki/Custom-Criteria).
+Version v0.1.249.2107 of Observatory Core's Explorer plugin introduced a completely new [Lua](https://www.lua.org/about.html)-based format for creating custom user criteria. This new format should be easier to use and significantly more powerful than both the previous [Expression Evaluator](https://github.com/codingseb/ExpressionEvaluator) criteria, and the [original Elite Observatory XML criteria format](https://github.com/Xjph/EliteObservatory/wiki/Custom-Criteria).
 
 ### Do you already know Lua?
 
