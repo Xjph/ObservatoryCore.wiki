@@ -60,7 +60,7 @@ Rather than simply wanting a true/false expression we now use the values we're c
 
 We've also split the conditions into two separate checks. While there's no technical reason it could not be done on one line, breaking them up this way improves readability, and conceptually separates the checks concerning the body itself (it is landable, is it hot, does it have parents), from the checks against the parent's data (do we have its scan data, is it a planet, does it have rings).
 
-If all of that passes then we return our successful results, which consists of three values. `true`, indicating that the check passed, the description string, and the detail string.
+If all of that passes then we return our successful results, which consists of three values. `true`, indicating that the check passed, the description string, and the detail string. In version v0.2.23019.109 and later the leading `true` can be optionally omitted and is simply inferred from there being any return value at all.
 
 There are of course different ways to construct this exact same check, depending largely on personal preference.
 
